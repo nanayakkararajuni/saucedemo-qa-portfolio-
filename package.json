@@ -1,0 +1,22 @@
+{
+  "name": "saucedemo-qa-portfolio-",
+  "version": "1.0.0",
+  "description": "This project is a Software Quality Assurance (QA) portfolio based on the SauceDemo (Swag Labs) e-commerce web application.",
+  "main": "index.js",
+  "scripts": {},
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/nanayakkararajuni/saucedemo-qa-portfolio-.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "bugs": {
+    "url": "https://github.com/nanayakkararajuni/saucedemo-qa-portfolio-/issues"
+  },
+  "homepage": "https://github.com/nanayakkararajuni/saucedemo-qa-portfolio-#readme",
+  "devDependencies": {
+    "@playwright/test": "^1.65.1",
+    "@types/node": "^26.6.6"
+  }
+}
